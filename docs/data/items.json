@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-02T00:53:45.301306+00:00",
+  "updated_at": "2026-12-03T06:01:47.470795+00:00",
   "items": [
     {
       "id": "a59501af9cabcc31",
@@ -572,6 +572,26 @@
       "first_seen": "2026-10-22T10:58:28.537908+00:00"
     },
     {
+      "id": "579da5c2e6618c0c",
+      "source": "Copernicus Data Space News",
+      "kind": "eo",
+      "title": "December 2, 2026 Copernicus Sentinel-3A unavailability notice for IP Manoeuvre #167 planned on 03/12/2026 [DOY 337] Operational ESA news Sentinel-3 Read article",
+      "url": "https://dataspace.copernicus.eu/news/2026-12-2-copernicus-sentinel-3a-unavailability-notice-ip-manoeuvre-167-planned-03122026-doy",
+      "summary": "December 2, 2026 Copernicus Sentinel-3A unavailability notice for IP Manoeuvre #167 planned on 03/12/2026 [DOY 337] Operational ESA news Sentinel-3 Read article",
+      "potential": "YÜKSEK — Teknik öğrenme, Türkiye uygulaması ve CV/makale çıktısına dönüşme potansiyeli var.",
+      "first_seen": "2026-12-03T06:01:47.470795+00:00"
+    },
+    {
+      "id": "46f5c56c88db763f",
+      "source": "Copernicus Data Space News",
+      "kind": "eo",
+      "title": "November 30, 2026 Copernicus Browser reaches more than one million visitors in 30 days! General Read article",
+      "url": "https://dataspace.copernicus.eu/news/2026-11-30-copernicus-browser-reaches-more-one-million-visitors-30-days",
+      "summary": "November 30, 2026 Copernicus Browser reaches more than one million visitors in 30 days! General Read article",
+      "potential": "ORTA — Somut veri, yöntem veya uygulama örneği içeriyorsa teknik nota ya da küçük uygulamaya dönüştürülebilir.",
+      "first_seen": "2026-12-03T06:01:47.470795+00:00"
+    },
+    {
       "id": "a04e768ef3bad4a5",
       "source": "Copernicus Data Space News",
       "kind": "eo",
@@ -1108,26 +1128,6 @@
       "title": "September 30, 2026 Copernicus Sentinel-3B unavailability notice for annual SLSTR Black Body Crossover Test planned between 29/09/2026 [DOY 272] and 01/10/2026 [DOY 274] Operational ESA news Sentinel-3 Read article",
       "url": "https://dataspace.copernicus.eu/news/2026-9-30-copernicus-sentinel-3b-unavailability-notice-annual-slstr-black-body-crossover-test",
       "summary": "September 30, 2026 Copernicus Sentinel-3B unavailability notice for annual SLSTR Black Body Crossover Test planned between 29/09/2026 [DOY 272] and 01/10/2026 [DOY 274] Operational ESA news Sentinel-3 Read article",
-      "potential": "YÜKSEK — Teknik öğrenme, Türkiye uygulaması ve CV/makale çıktısına dönüşme potansiyeli var.",
-      "first_seen": "2026-10-22T10:58:28.537908+00:00"
-    },
-    {
-      "id": "54b2878692035ba2",
-      "source": "Copernicus Data Space News",
-      "kind": "eo",
-      "title": "September 28, 2026 Copernicus Sentinel-3B unavailability notice for the CAM Manoeuvre #167 planned on 25 September 2026 [DOY 268] Operational ESA news Sentinel-3 Read article",
-      "url": "https://dataspace.copernicus.eu/news/2026-9-28-copernicus-sentinel-3b-unavailability-notice-cam-manoeuvre-167-planned-25-september",
-      "summary": "September 28, 2026 Copernicus Sentinel-3B unavailability notice for the CAM Manoeuvre #167 planned on 25 September 2026 [DOY 268] Operational ESA news Sentinel-3 Read article",
-      "potential": "YÜKSEK — Teknik öğrenme, Türkiye uygulaması ve CV/makale çıktısına dönüşme potansiyeli var.",
-      "first_seen": "2026-10-22T10:58:28.537908+00:00"
-    },
-    {
-      "id": "474d981ffd2ec428",
-      "source": "Copernicus Data Space News",
-      "kind": "eo",
-      "title": "September 28, 2026 Copernicus Sentinel-3B unavailability notice for the CAM Manoeuvre #166 planned on 25 September 2026 [DOY 268] Operational ESA news Sentinel-3 Read article",
-      "url": "https://dataspace.copernicus.eu/news/2026-9-28-copernicus-sentinel-3b-unavailability-notice-cam-manoeuvre-166-planned-25-september",
-      "summary": "September 28, 2026 Copernicus Sentinel-3B unavailability notice for the CAM Manoeuvre #166 planned on 25 September 2026 [DOY 268] Operational ESA news Sentinel-3 Read article",
       "potential": "YÜKSEK — Teknik öğrenme, Türkiye uygulaması ve CV/makale çıktısına dönüşme potansiyeli var.",
       "first_seen": "2026-10-22T10:58:28.537908+00:00"
     },
@@ -1833,18 +1833,15 @@
     }
   ],
   "lesson": {
-    "topic": "Sentinel-1: radar gözünden Dünya",
-    "category": "Sentinel / SAR",
-    "what": "Sentinel-1, C-band sentetik açıklıklı radar (SAR) kullanan Copernicus görevidir. Optik bir kamera gibi yansıyan güneş ışığını ölçmek yerine kendi mikrodalga sinyalini gönderip yüzeyden dönen sinyali kaydeder. Bu nedenle gece-gündüz çalışabilir ve bulutluluk optik sistemlere göre çok daha az sorun yaratır.",
-    "why": "Sentinel-1 yalnızca bir “radar görüntüsü” kaynağı değildir. GRD ürünleri taşkın, kıyı ve arazi değişimi gibi uygulamalarda; SLC ürünleri ise faz bilgisini koruduğu için interferometri ve yüzey deformasyonu çalışmalarında kritik rol oynar.",
-    "access": "Copernicus Data Space Browser ile görsel keşif yapabilir; STAC/OData ile ürün arayabilir; Python/openEO gibi araçlarla iş akışını otomatikleştirebilirsin. InSAR için ürün tipini ve yörünge geometrisini özellikle doğru seçmek gerekir.",
-    "you": "PS-InSAR deneyiminle doğrudan bağlantılı. Yeni bir bölgeyi sıfırdan işlemek yerine Copernicus EGMS sonuçlarıyla kendi InSAR sonuçlarını karşılaştırarak yöntem doğrulaması ve ölçek karşılaştırması yapabilirsin.",
-    "idea": "Bir maden/heyelan alanında kendi PS-InSAR hız alanın ile EGMS hızlarını; mekânsal kapsama, LOS hızları, anomali konumları ve veri yoğunluğu açısından karşılaştır.",
-    "details": "Sentinel-1 verisini okurken dört şeyi birlikte düşün: ürün seviyesi, çekim modu, polarizasyon ve yörünge. GRD genlik bilgisini pratik biçimde sunar; SLC ise kompleks veri ve faz bilgisini korur. IW modu kara uygulamalarında en sık karşılaşacağın moddur. VV/VH gibi polarizasyonlar yüzey pürüzlülüğü, yapı ve nem koşullarına farklı duyarlılık gösterir. InSAR tarafında iki görüntünün faz farkından doğrudan dikey hareket ölçülmez; ölçüm sensörün bakış doğrultusundaki LOS bileşenidir. Bu nedenle ascending/descending geometri ve referans noktası yorumda önemlidir.",
-    "workflow": "1) Araştırma sorusunu belirle. 2) Uygun SLC/GRD ürününü seç. 3) Aynı yörünge/geometriyi koru. 4) Kalite ve ön işlem adımlarını uygula. 5) Sonucu EGMS gibi bağımsız ürünlerle karşılaştır.",
-    "limits": "Radarın buluttan etkilenmemesi her yüzeyde kusursuz sonuç verdiği anlamına gelmez. Bitki örtüsü, kar, hızlı yüzey değişimi ve zamansal dekorrelasyon interferometrik tutarlılığı düşürebilir.",
-    "concepts": "SAR · SLC/GRD · LOS · InSAR",
-    "url": "https://dataspace.copernicus.eu/explore-data/data-collections/sentinel-data/sentinel-1"
+    "topic": "Sentinel-5P + TROPOMI: atmosferi haritalamak",
+    "category": "Atmosfer",
+    "what": "Sentinel-5P üzerindeki TROPOMI sensörü NO₂, SO₂, CO, CH₄, ozon, formaldehit ve aerosol gibi atmosfer bileşenlerini küresel ölçekte izler. Bu ürünler doğrudan yer seviyesi hava kalitesi istasyonu ölçümü değildir; atmosferik kolon bilgisini temsil eden ürünlerin fiziksel anlamı analizden önce anlaşılmalıdır.",
+    "why": "Uydu atmosfer ürünlerinde kalite bayrakları ve qa_value gibi değişkenler kritik önemdedir. Haritayı doğrudan ortalamak yerine düşük kaliteli gözlemleri elemek, bulut ve ölçüm geometrisi etkilerini dikkate almak gerekir.",
+    "access": "CDSE üzerinde Sentinel-5P koleksiyonlarına erişilebilir; bazı Level-2 koleksiyonları openEO ile sunucu tarafında işlenebilir. Böylece büyük zaman serilerini tek tek dosya indirmeden analiz etmek mümkündür.",
+    "you": "CBS + iklim/çevre profilin için yeni bir araştırma hattı açar. Arazi kullanımı, ulaşım veya sanayi katmanlarını atmosfer gözlemleriyle ilişkilendirerek EO ile politika/şehir çalışmalarını birleştirebilirsin.",
+    "idea": "Ankara’da 2019–2026 NO₂ mevsimselliğini CLMS arazi örtüsü ve ana ulaşım koridorlarıyla birlikte incele; uydu ürününün sınırlılıklarını ayrıca tartış.",
+    "concepts": "TROPOMI · L2 · qa_value · tropospheric column",
+    "url": "https://dataspace.copernicus.eu/explore-data/data-collections/sentinel-data/sentinel-5p"
   },
   "curriculum": [
     {
@@ -1943,10 +1940,10 @@
     }
   ],
   "errors": [
-    "AÇA Türkiye: HTTPSConnectionPool(host='aca.csb.gov.tr', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='aca.csb.gov.tr', port=443) at 0x767b2e57aae0>, 'Connection to aca.csb.gov.tr timed out. (connect timeout=35)'))",
-    "Copernicus Land News: HTTPSConnectionPool(host='land.copernicus.eu', port=443): Max retries exceeded with url: /en/news (Caused by SSLError(SSLError(1, '[SSL: TLSV1_UNRECOGNIZED_NAME] tlsv1 unrecognized name (_ssl.c:1011)')))",
-    "Copernicus Land Products: HTTPSConnectionPool(host='land.copernicus.eu', port=443): Max retries exceeded with url: /en/products (Caused by SSLError(SSLError(1, '[SSL: TLSV1_UNRECOGNIZED_NAME] tlsv1 unrecognized name (_ssl.c:1011)')))",
-    "Eionet: HTTPSConnectionPool(host='www.eionet.europa.eu', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.eionet.europa.eu', port=443) at 0x767b2cab0b00>, 'Connection to www.eionet.europa.eu timed out. (connect timeout=35)'))",
-    "Eionet Dataflows: HTTPSConnectionPool(host='www.eionet.europa.eu', port=443): Max retries exceeded with url: /reportnet/dataflows (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.eionet.europa.eu', port=443) at 0x767b2cab1460>, 'Connection to www.eionet.europa.eu timed out. (connect timeout=35)'))"
+    "AÇA Türkiye: HTTPSConnectionPool(host='aca.csb.gov.tr', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='aca.csb.gov.tr', port=443) at 0x7903b87e3ad0>, 'Connection to aca.csb.gov.tr timed out. (connect timeout=35)'))",
+    "Copernicus Land News: 503 Server Error: Service Temporarily Unavailable for url: https://land.copernicus.eu/en/news",
+    "Copernicus Land Products: 503 Server Error: Service Temporarily Unavailable for url: https://land.copernicus.eu/en/products",
+    "Eionet: HTTPSConnectionPool(host='www.eionet.europa.eu', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.eionet.europa.eu', port=443) at 0x7903b8244a70>, 'Connection to www.eionet.europa.eu timed out. (connect timeout=35)'))",
+    "Eionet Dataflows: HTTPSConnectionPool(host='www.eionet.europa.eu', port=443): Max retries exceeded with url: /reportnet/dataflows (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.eionet.europa.eu', port=443) at 0x7903b82453d0>, 'Connection to www.eionet.europa.eu timed out. (connect timeout=35)'))"
   ]
 }

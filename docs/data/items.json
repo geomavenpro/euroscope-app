@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-09T03:08:00.029946+00:00",
+  "updated_at": "2026-12-09T19:50:03.514147+00:00",
   "items": [
     {
       "id": "a59501af9cabcc31",
@@ -572,6 +572,26 @@
       "first_seen": "2026-10-22T10:58:28.537908+00:00"
     },
     {
+      "id": "55d8e50d77ef2168",
+      "source": "Copernicus Data Space News",
+      "kind": "eo",
+      "title": "December 9, 2026 New Notebook: Explore Habitat Connectivity in openEO with Vector Cubes General Read article",
+      "url": "https://dataspace.copernicus.eu/news/2026-12-9-new-notebook-explore-habitat-connectivity-openeo-vector-cubes",
+      "summary": "December 9, 2026 New Notebook: Explore Habitat Connectivity in openEO with Vector Cubes General Read article",
+      "potential": "YÜKSEK — Teknik öğrenme, Türkiye uygulaması ve CV/makale çıktısına dönüşme potansiyeli var.",
+      "first_seen": "2026-12-09T19:50:03.514147+00:00"
+    },
+    {
+      "id": "414f8226fe5ace1e",
+      "source": "Copernicus Data Space News",
+      "kind": "eo",
+      "title": "December 9, 2026 Degradation in access to CDSE services - 09.12 Service disruption Sentinel-1 Sentinel-2 Sentinel-3 Sentinel-5P Read article",
+      "url": "https://dataspace.copernicus.eu/news/2026-12-9-degradation-access-cdse-services-0912",
+      "summary": "December 9, 2026 Degradation in access to CDSE services - 09.12 Service disruption Sentinel-1 Sentinel-2 Sentinel-3 Sentinel-5P Read article",
+      "potential": "YÜKSEK — Teknik öğrenme, Türkiye uygulaması ve CV/makale çıktısına dönüşme potansiyeli var.",
+      "first_seen": "2026-12-09T19:50:03.514147+00:00"
+    },
+    {
       "id": "0947f311cf2f22e5",
       "source": "Copernicus Data Space News",
       "kind": "eo",
@@ -1108,26 +1128,6 @@
       "title": "October 7, 2026 Copernicus Sentinel-3A unavailability notice for OLCI soft reset unplanned on 07/10/2026 [DOY 280] Operational ESA news Sentinel-3 Read article",
       "url": "https://dataspace.copernicus.eu/news/2026-10-7-copernicus-sentinel-3a-unavailability-notice-olci-soft-reset-unplanned-07102026-doy",
       "summary": "October 7, 2026 Copernicus Sentinel-3A unavailability notice for OLCI soft reset unplanned on 07/10/2026 [DOY 280] Operational ESA news Sentinel-3 Read article",
-      "potential": "YÜKSEK — Teknik öğrenme, Türkiye uygulaması ve CV/makale çıktısına dönüşme potansiyeli var.",
-      "first_seen": "2026-10-22T10:58:28.537908+00:00"
-    },
-    {
-      "id": "166c92f6d83751bb",
-      "source": "Copernicus Data Space News",
-      "kind": "eo",
-      "title": "October 7, 2026 Copernicus Sentinel-5P Data Unavailability on 07 October 2026 Operational ESA news Sentinel-5P Read article",
-      "url": "https://dataspace.copernicus.eu/news/2026-10-7-copernicus-sentinel-5p-data-unavailability-07-october-2026",
-      "summary": "October 7, 2026 Copernicus Sentinel-5P Data Unavailability on 07 October 2026 Operational ESA news Sentinel-5P Read article",
-      "potential": "YÜKSEK — Teknik öğrenme, Türkiye uygulaması ve CV/makale çıktısına dönüşme potansiyeli var.",
-      "first_seen": "2026-10-22T10:58:28.537908+00:00"
-    },
-    {
-      "id": "6dc0ac76e0bab00f",
-      "source": "Copernicus Data Space News",
-      "kind": "eo",
-      "title": "October 6, 2026 Sentinel-3 Level-2 Land Surface Temperature now available in Copernicus Browser New data Sentinel-3 Read article",
-      "url": "https://dataspace.copernicus.eu/news/2026-10-6-sentinel-3-level-2-land-surface-temperature-now-available-copernicus-browser",
-      "summary": "October 6, 2026 Sentinel-3 Level-2 Land Surface Temperature now available in Copernicus Browser New data Sentinel-3 Read article",
       "potential": "YÜKSEK — Teknik öğrenme, Türkiye uygulaması ve CV/makale çıktısına dönüşme potansiyeli var.",
       "first_seen": "2026-10-22T10:58:28.537908+00:00"
     },
@@ -1833,15 +1833,15 @@
     }
   ],
   "lesson": {
-    "topic": "STAC ve OData: katalog API’si ne demek?",
-    "category": "API / Veri Keşfi",
-    "what": "STAC, mekânsal-zamansal varlıkları standart JSON yapılarıyla tanımlayan açık bir katalog yaklaşımıdır. OData ise CDSE kataloğunda ürünleri özelliklerine göre sorgulamak ve erişmek için kullanılan başka bir API yoludur. İkisi de “uydu görüntüsünü analiz eden algoritma” değildir; öncelikle doğru veriyi bulma ve erişim problemini çözer.",
-    "why": "Manuel Browser kullanımı birkaç görüntü için yeterlidir. Yüzlerce tarih, farklı AOI veya tekrarlanan araştırma akışı olduğunda programatik katalog sorgusu araştırmanın tekrarlanabilirliğini ciddi biçimde artırır.",
-    "access": "Python/Colab içinde tarih, geometri, koleksiyon ve ürün özelliklerine göre sorgu kurup sonuç URL/kimliklerini sonraki indirme veya işleme adımına aktarabilirsin.",
-    "you": "Afet öncesi/sonrası veya uzun zaman serisi analizlerinde veri toplama aşamasını otomatikleştirmen için yararlı.",
-    "idea": "Türkiye’de seçilen herhangi bir afet AOI’si için olay tarihinden önce/sonra uygun Sentinel ürünlerini otomatik bulan küçük bir “EO Data Finder” geliştir.",
-    "concepts": "catalogue · collection · item · spatial/temporal query",
-    "url": "https://documentation.dataspace.copernicus.eu/APIs.html"
+    "topic": "Eionet ve Reportnet: verinin kurumsal yolculuğu",
+    "category": "EEA / Veri Yönetişimi",
+    "what": "Eionet, Avrupa Çevre Ajansı ile üye ve işbirliği ülkelerindeki kurumları birbirine bağlayan çevre bilgi ağıdır. Reportnet ise çevresel raporlama ve veri akışlarının yürütülmesinde kullanılan altyapıdır. Burada konu yalnız teknik veri formatı değil; veri sorumluluğu, raporlama takvimi, kalite ve kurumsal iş akışıdır.",
+    "why": "AÇA’da çalışmak isteyen bir CBS/EO uzmanı için yalnız uydu analizi bilmek yeterli değildir. Verinin ulusal kurumdan Avrupa düzeyindeki değerlendirmeye nasıl ulaştığını anlamak, Eionet ekosistemini kavramanın temelidir.",
+    "access": "Eionet/Reportnet sayfalarındaki dataflow ve raporlama kaynakları üzerinden hangi çevre temasının hangi veri akışıyla raporlandığını inceleyebilirsin.",
+    "you": "Bakanlık deneyimini teknik CBS becerisiyle birleştirebileceğin alan tam olarak burası. Ulusal veri üretimi ile Avrupa çevre veri yönetişimi arasındaki köprüyü öğrenmek SNE profiline doğrudan katkı sağlar.",
+    "idea": "Bir çevre temasını seçip Türkiye’deki veri üretim zinciri ile ilgili Eionet/Reportnet veri akışını süreç, veri modeli ve CBS birlikte çalışabilirliği açısından eşleştir.",
+    "concepts": "Eionet · dataflow · reporting obligation · data governance",
+    "url": "https://www.eionet.europa.eu/reportnet/dataflows"
   },
   "curriculum": [
     {
@@ -1940,7 +1940,7 @@
     }
   ],
   "errors": [
-    "AÇA Türkiye: HTTPSConnectionPool(host='aca.csb.gov.tr', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='aca.csb.gov.tr', port=443) at 0x79030634b500>, 'Connection to aca.csb.gov.tr timed out. (connect timeout=35)'))",
+    "AÇA Türkiye: HTTPSConnectionPool(host='aca.csb.gov.tr', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='aca.csb.gov.tr', port=443) at 0x7ebb58dce150>, 'Connection to aca.csb.gov.tr timed out. (connect timeout=35)'))",
     "Copernicus Land News: 503 Server Error: Service Temporarily Unavailable for url: https://land.copernicus.eu/en/news",
     "Copernicus Land Products: 503 Server Error: Service Temporarily Unavailable for url: https://land.copernicus.eu/en/products",
     "Eionet: 503 Server Error: Service Temporarily Unavailable for url: https://www.eionet.europa.eu/",

@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-09T19:50:03.514147+00:00",
+  "updated_at": "2026-12-10T21:47:03.833514+00:00",
   "items": [
     {
       "id": "a59501af9cabcc31",
@@ -572,6 +572,26 @@
       "first_seen": "2026-10-22T10:58:28.537908+00:00"
     },
     {
+      "id": "fa93635e027f8ec2",
+      "source": "Copernicus Data Space News",
+      "kind": "eo",
+      "title": "December 10, 2026 Copernicus Sentinel-5 Precursor (S5P) – UPAS processor v3.0.2 operational switch Operational ESA news Sentinel-5P Read article",
+      "url": "https://dataspace.copernicus.eu/news/2026-12-10-copernicus-sentinel-5-precursor-s5p-upas-processor-v302-operational-switch",
+      "summary": "December 10, 2026 Copernicus Sentinel-5 Precursor (S5P) – UPAS processor v3.0.2 operational switch Operational ESA news Sentinel-5P Read article",
+      "potential": "YÜKSEK — Teknik öğrenme, Türkiye uygulaması ve CV/makale çıktısına dönüşme potansiyeli var.",
+      "first_seen": "2026-12-10T21:47:03.833514+00:00"
+    },
+    {
+      "id": "6b00f89d085a0068",
+      "source": "Copernicus Data Space News",
+      "kind": "eo",
+      "title": "December 9, 2026 New Geospatial AI Playbook: A Guide Across the Machine-Learning Workflow General Sentinel-1 Sentinel-2 Read article",
+      "url": "https://dataspace.copernicus.eu/news/2026-12-9-new-geospatial-ai-playbook-guide-across-machine-learning-workflow",
+      "summary": "December 9, 2026 New Geospatial AI Playbook: A Guide Across the Machine-Learning Workflow General Sentinel-1 Sentinel-2 Read article",
+      "potential": "YÜKSEK — Teknik öğrenme, Türkiye uygulaması ve CV/makale çıktısına dönüşme potansiyeli var.",
+      "first_seen": "2026-12-10T21:47:03.833514+00:00"
+    },
+    {
       "id": "55d8e50d77ef2168",
       "source": "Copernicus Data Space News",
       "kind": "eo",
@@ -582,6 +602,16 @@
       "first_seen": "2026-12-09T19:50:03.514147+00:00"
     },
     {
+      "id": "9f2c6dad3e965698",
+      "source": "Copernicus Data Space News",
+      "kind": "eo",
+      "title": "December 9, 2026 Product update: Water, Snow and Ice portfolio New feature Copernicus Land Monitoring Service Read article",
+      "url": "https://dataspace.copernicus.eu/news/2026-12-9-product-update-water-snow-and-ice-portfolio",
+      "summary": "December 9, 2026 Product update: Water, Snow and Ice portfolio New feature Copernicus Land Monitoring Service Read article",
+      "potential": "YÜKSEK — Teknik öğrenme, Türkiye uygulaması ve CV/makale çıktısına dönüşme potansiyeli var.",
+      "first_seen": "2026-12-10T21:47:03.833514+00:00"
+    },
+    {
       "id": "414f8226fe5ace1e",
       "source": "Copernicus Data Space News",
       "kind": "eo",
@@ -590,6 +620,16 @@
       "summary": "December 9, 2026 Degradation in access to CDSE services - 09.12 Service disruption Sentinel-1 Sentinel-2 Sentinel-3 Sentinel-5P Read article",
       "potential": "YÜKSEK — Teknik öğrenme, Türkiye uygulaması ve CV/makale çıktısına dönüşme potansiyeli var.",
       "first_seen": "2026-12-09T19:50:03.514147+00:00"
+    },
+    {
+      "id": "ffec9fe88c19712a",
+      "source": "Copernicus Data Space News",
+      "kind": "eo",
+      "title": "December 9, 2026 Replacement of the current STAC catalogue API with the SFEOS STAC API General New feature Read article",
+      "url": "https://dataspace.copernicus.eu/news/2026-12-9-replacement-current-stac-catalogue-api-sfeos-stac-api",
+      "summary": "December 9, 2026 Replacement of the current STAC catalogue API with the SFEOS STAC API General New feature Read article",
+      "potential": "YÜKSEK — Teknik öğrenme, Türkiye uygulaması ve CV/makale çıktısına dönüşme potansiyeli var.",
+      "first_seen": "2026-12-10T21:47:03.833514+00:00"
     },
     {
       "id": "0947f311cf2f22e5",
@@ -1088,46 +1128,6 @@
       "title": "October 13, 2026 Copernicus Sentinel-5 Precursor (S5P) products improvement Operational ESA news Read article",
       "url": "https://dataspace.copernicus.eu/news/2026-10-13-copernicus-sentinel-5-precursor-s5p-products-improvement",
       "summary": "October 13, 2026 Copernicus Sentinel-5 Precursor (S5P) products improvement Operational ESA news Read article",
-      "potential": "YÜKSEK — Teknik öğrenme, Türkiye uygulaması ve CV/makale çıktısına dönüşme potansiyeli var.",
-      "first_seen": "2026-10-22T10:58:28.537908+00:00"
-    },
-    {
-      "id": "b72a087597c5f5a0",
-      "source": "Copernicus Data Space News",
-      "kind": "eo",
-      "title": "October 12, 2026 Copernicus Data Space Ecosystem and Copernicus Marine Service logins mutually accepted General Read article",
-      "url": "https://dataspace.copernicus.eu/news/2026-10-12-copernicus-data-space-ecosystem-and-copernicus-marine-service-logins-mutually",
-      "summary": "October 12, 2026 Copernicus Data Space Ecosystem and Copernicus Marine Service logins mutually accepted General Read article",
-      "potential": "ORTA — Somut veri, yöntem veya uygulama örneği içeriyorsa teknik nota ya da küçük uygulamaya dönüştürülebilir.",
-      "first_seen": "2026-10-22T10:58:28.537908+00:00"
-    },
-    {
-      "id": "6ea5bdc326bef8a4",
-      "source": "Copernicus Data Space News",
-      "kind": "eo",
-      "title": "October 9, 2026 Sentinel-2A Extension Campaign to Continue Until the End of 2027 Operational ESA news Sentinel-2 Read article",
-      "url": "https://dataspace.copernicus.eu/news/2026-10-9-sentinel-2a-extension-campaign-continue-until-end-2027",
-      "summary": "October 9, 2026 Sentinel-2A Extension Campaign to Continue Until the End of 2027 Operational ESA news Sentinel-2 Read article",
-      "potential": "YÜKSEK — Teknik öğrenme, Türkiye uygulaması ve CV/makale çıktısına dönüşme potansiyeli var.",
-      "first_seen": "2026-10-22T10:58:28.537908+00:00"
-    },
-    {
-      "id": "0423c9b8f541b0f2",
-      "source": "Copernicus Data Space News",
-      "kind": "eo",
-      "title": "October 8, 2026 Copernicus Sentinel-3A unavailability notice for annual SLSTR Black Body Crossover Test planned between 08/10/2026 [DOY 281] and 10/10/2026 [DOY 283] Operational ESA news Sentinel-3 Read article",
-      "url": "https://dataspace.copernicus.eu/news/2026-10-8-copernicus-sentinel-3a-unavailability-notice-annual-slstr-black-body-crossover-test",
-      "summary": "October 8, 2026 Copernicus Sentinel-3A unavailability notice for annual SLSTR Black Body Crossover Test planned between 08/10/2026 [DOY 281] and 10/10/2026 [DOY 283] Operational ESA news Sentinel-3 Read article",
-      "potential": "YÜKSEK — Teknik öğrenme, Türkiye uygulaması ve CV/makale çıktısına dönüşme potansiyeli var.",
-      "first_seen": "2026-10-22T10:58:28.537908+00:00"
-    },
-    {
-      "id": "e18c32ec905e96c2",
-      "source": "Copernicus Data Space News",
-      "kind": "eo",
-      "title": "October 7, 2026 Copernicus Sentinel-3A unavailability notice for OLCI soft reset unplanned on 07/10/2026 [DOY 280] Operational ESA news Sentinel-3 Read article",
-      "url": "https://dataspace.copernicus.eu/news/2026-10-7-copernicus-sentinel-3a-unavailability-notice-olci-soft-reset-unplanned-07102026-doy",
-      "summary": "October 7, 2026 Copernicus Sentinel-3A unavailability notice for OLCI soft reset unplanned on 07/10/2026 [DOY 280] Operational ESA news Sentinel-3 Read article",
       "potential": "YÜKSEK — Teknik öğrenme, Türkiye uygulaması ve CV/makale çıktısına dönüşme potansiyeli var.",
       "first_seen": "2026-10-22T10:58:28.537908+00:00"
     },
@@ -1833,15 +1833,15 @@
     }
   ],
   "lesson": {
-    "topic": "Eionet ve Reportnet: verinin kurumsal yolculuğu",
-    "category": "EEA / Veri Yönetişimi",
-    "what": "Eionet, Avrupa Çevre Ajansı ile üye ve işbirliği ülkelerindeki kurumları birbirine bağlayan çevre bilgi ağıdır. Reportnet ise çevresel raporlama ve veri akışlarının yürütülmesinde kullanılan altyapıdır. Burada konu yalnız teknik veri formatı değil; veri sorumluluğu, raporlama takvimi, kalite ve kurumsal iş akışıdır.",
-    "why": "AÇA’da çalışmak isteyen bir CBS/EO uzmanı için yalnız uydu analizi bilmek yeterli değildir. Verinin ulusal kurumdan Avrupa düzeyindeki değerlendirmeye nasıl ulaştığını anlamak, Eionet ekosistemini kavramanın temelidir.",
-    "access": "Eionet/Reportnet sayfalarındaki dataflow ve raporlama kaynakları üzerinden hangi çevre temasının hangi veri akışıyla raporlandığını inceleyebilirsin.",
-    "you": "Bakanlık deneyimini teknik CBS becerisiyle birleştirebileceğin alan tam olarak burası. Ulusal veri üretimi ile Avrupa çevre veri yönetişimi arasındaki köprüyü öğrenmek SNE profiline doğrudan katkı sağlar.",
-    "idea": "Bir çevre temasını seçip Türkiye’deki veri üretim zinciri ile ilgili Eionet/Reportnet veri akışını süreç, veri modeli ve CBS birlikte çalışabilirliği açısından eşleştir.",
-    "concepts": "Eionet · dataflow · reporting obligation · data governance",
-    "url": "https://www.eionet.europa.eu/reportnet/dataflows"
+    "topic": "Sentinel-3: kıyı ve çevre izlemede farklı ölçek",
+    "category": "Sentinel / Okyanus-Kara",
+    "what": "Sentinel-3; okyanus rengi, kara/deniz yüzey sıcaklığı ve yüzey özelliklerini izleyen çok sensörlü bir görevdir. Sentinel-2 kadar yüksek mekânsal çözünürlük hedeflemez; bunun yerine geniş alanı sık tekrarlarla gözlemek çevresel zaman serileri için avantaj sağlar.",
+    "why": "Bir sensörün “daha yüksek çözünürlüklü” olması her zaman daha iyi olduğu anlamına gelmez. Kıyı su kalitesi gibi konularda Sentinel-2 mekânsal ayrıntı sağlarken Sentinel-3 daha sık ve geniş ölçekli çevresel gözlem sağlayabilir.",
+    "access": "CDSE üzerinden Sentinel-3 koleksiyonları keşfedilebilir ve indirilebilir. Ürün seçerken sensör ve ürün tipini araştırma sorusuna göre ayırmak gerekir.",
+    "you": "İzmir Körfezi çalışmanda Sentinel-2 tabanlı göstergelerin yanına Sentinel-3 deniz rengi ürünlerini eklemek, tek sensörlü analizden çok-sensörlü bir çalışmaya geçiş sağlar.",
+    "idea": "İzmir Körfezi için Sentinel-2 ve Sentinel-3 tabanlı klorofil göstergelerinin mekânsal ve zamansal uyumunu istasyon verileriyle değerlendir.",
+    "concepts": "OLCI · SLSTR · ocean colour · temporal resolution",
+    "url": "https://dataspace.copernicus.eu/explore-data/data-collections/sentinel-data/sentinel-3"
   },
   "curriculum": [
     {
@@ -1940,7 +1940,7 @@
     }
   ],
   "errors": [
-    "AÇA Türkiye: HTTPSConnectionPool(host='aca.csb.gov.tr', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='aca.csb.gov.tr', port=443) at 0x7ebb58dce150>, 'Connection to aca.csb.gov.tr timed out. (connect timeout=35)'))",
+    "AÇA Türkiye: HTTPSConnectionPool(host='aca.csb.gov.tr', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='aca.csb.gov.tr', port=443) at 0x702065856840>, 'Connection to aca.csb.gov.tr timed out. (connect timeout=35)'))",
     "Copernicus Land News: 503 Server Error: Service Temporarily Unavailable for url: https://land.copernicus.eu/en/news",
     "Copernicus Land Products: 503 Server Error: Service Temporarily Unavailable for url: https://land.copernicus.eu/en/products",
     "Eionet: 503 Server Error: Service Temporarily Unavailable for url: https://www.eionet.europa.eu/",

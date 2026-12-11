@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-10T21:47:03.833514+00:00",
+  "updated_at": "2026-12-11T22:44:12.478829+00:00",
   "items": [
     {
       "id": "a59501af9cabcc31",
@@ -572,6 +572,16 @@
       "first_seen": "2026-10-22T10:58:28.537908+00:00"
     },
     {
+      "id": "4e6c85c5d4c6f58c",
+      "source": "Copernicus Data Space News",
+      "kind": "eo",
+      "title": "December 11, 2026 What's new in openEO: Gamma0 RTC backscatter and accurate Sentinel-2 viewing angles General New feature Sentinel-2 Sentinel-3 Read article",
+      "url": "https://dataspace.copernicus.eu/news/2026-12-11-whats-new-openeo-gamma0-rtc-backscatter-and-accurate-sentinel-2-viewing-angles",
+      "summary": "December 11, 2026 What's new in openEO: Gamma0 RTC backscatter and accurate Sentinel-2 viewing angles General New feature Sentinel-2 Sentinel-3 Read article",
+      "potential": "YÜKSEK — Teknik öğrenme, Türkiye uygulaması ve CV/makale çıktısına dönüşme potansiyeli var.",
+      "first_seen": "2026-12-11T22:44:12.478829+00:00"
+    },
+    {
       "id": "fa93635e027f8ec2",
       "source": "Copernicus Data Space News",
       "kind": "eo",
@@ -1118,16 +1128,6 @@
       "title": "October 14, 2026 New openEO Community Example: Detect Harvest Timing with Sentinel-1 SAR Coherence General Use cases Sentinel-1 Read article",
       "url": "https://dataspace.copernicus.eu/news/2026-10-14-new-openeo-community-example-detect-harvest-timing-sentinel-1-sar-coherence",
       "summary": "October 14, 2026 New openEO Community Example: Detect Harvest Timing with Sentinel-1 SAR Coherence General Use cases Sentinel-1 Read article",
-      "potential": "YÜKSEK — Teknik öğrenme, Türkiye uygulaması ve CV/makale çıktısına dönüşme potansiyeli var.",
-      "first_seen": "2026-10-22T10:58:28.537908+00:00"
-    },
-    {
-      "id": "bbe81c3dc8e4e847",
-      "source": "Copernicus Data Space News",
-      "kind": "eo",
-      "title": "October 13, 2026 Copernicus Sentinel-5 Precursor (S5P) products improvement Operational ESA news Read article",
-      "url": "https://dataspace.copernicus.eu/news/2026-10-13-copernicus-sentinel-5-precursor-s5p-products-improvement",
-      "summary": "October 13, 2026 Copernicus Sentinel-5 Precursor (S5P) products improvement Operational ESA news Read article",
       "potential": "YÜKSEK — Teknik öğrenme, Türkiye uygulaması ve CV/makale çıktısına dönüşme potansiyeli var.",
       "first_seen": "2026-10-22T10:58:28.537908+00:00"
     },
@@ -1833,15 +1833,15 @@
     }
   ],
   "lesson": {
-    "topic": "Sentinel-3: kıyı ve çevre izlemede farklı ölçek",
-    "category": "Sentinel / Okyanus-Kara",
-    "what": "Sentinel-3; okyanus rengi, kara/deniz yüzey sıcaklığı ve yüzey özelliklerini izleyen çok sensörlü bir görevdir. Sentinel-2 kadar yüksek mekânsal çözünürlük hedeflemez; bunun yerine geniş alanı sık tekrarlarla gözlemek çevresel zaman serileri için avantaj sağlar.",
-    "why": "Bir sensörün “daha yüksek çözünürlüklü” olması her zaman daha iyi olduğu anlamına gelmez. Kıyı su kalitesi gibi konularda Sentinel-2 mekânsal ayrıntı sağlarken Sentinel-3 daha sık ve geniş ölçekli çevresel gözlem sağlayabilir.",
-    "access": "CDSE üzerinden Sentinel-3 koleksiyonları keşfedilebilir ve indirilebilir. Ürün seçerken sensör ve ürün tipini araştırma sorusuna göre ayırmak gerekir.",
-    "you": "İzmir Körfezi çalışmanda Sentinel-2 tabanlı göstergelerin yanına Sentinel-3 deniz rengi ürünlerini eklemek, tek sensörlü analizden çok-sensörlü bir çalışmaya geçiş sağlar.",
-    "idea": "İzmir Körfezi için Sentinel-2 ve Sentinel-3 tabanlı klorofil göstergelerinin mekânsal ve zamansal uyumunu istasyon verileriyle değerlendir.",
-    "concepts": "OLCI · SLSTR · ocean colour · temporal resolution",
-    "url": "https://dataspace.copernicus.eu/explore-data/data-collections/sentinel-data/sentinel-3"
+    "topic": "STAC ve OData: katalog API’si ne demek?",
+    "category": "API / Veri Keşfi",
+    "what": "STAC, mekânsal-zamansal varlıkları standart JSON yapılarıyla tanımlayan açık bir katalog yaklaşımıdır. OData ise CDSE kataloğunda ürünleri özelliklerine göre sorgulamak ve erişmek için kullanılan başka bir API yoludur. İkisi de “uydu görüntüsünü analiz eden algoritma” değildir; öncelikle doğru veriyi bulma ve erişim problemini çözer.",
+    "why": "Manuel Browser kullanımı birkaç görüntü için yeterlidir. Yüzlerce tarih, farklı AOI veya tekrarlanan araştırma akışı olduğunda programatik katalog sorgusu araştırmanın tekrarlanabilirliğini ciddi biçimde artırır.",
+    "access": "Python/Colab içinde tarih, geometri, koleksiyon ve ürün özelliklerine göre sorgu kurup sonuç URL/kimliklerini sonraki indirme veya işleme adımına aktarabilirsin.",
+    "you": "Afet öncesi/sonrası veya uzun zaman serisi analizlerinde veri toplama aşamasını otomatikleştirmen için yararlı.",
+    "idea": "Türkiye’de seçilen herhangi bir afet AOI’si için olay tarihinden önce/sonra uygun Sentinel ürünlerini otomatik bulan küçük bir “EO Data Finder” geliştir.",
+    "concepts": "catalogue · collection · item · spatial/temporal query",
+    "url": "https://documentation.dataspace.copernicus.eu/APIs.html"
   },
   "curriculum": [
     {
@@ -1940,7 +1940,7 @@
     }
   ],
   "errors": [
-    "AÇA Türkiye: HTTPSConnectionPool(host='aca.csb.gov.tr', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='aca.csb.gov.tr', port=443) at 0x702065856840>, 'Connection to aca.csb.gov.tr timed out. (connect timeout=35)'))",
+    "AÇA Türkiye: HTTPSConnectionPool(host='aca.csb.gov.tr', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='aca.csb.gov.tr', port=443) at 0x7d8c7e8631d0>, 'Connection to aca.csb.gov.tr timed out. (connect timeout=35)'))",
     "Copernicus Land News: 503 Server Error: Service Temporarily Unavailable for url: https://land.copernicus.eu/en/news",
     "Copernicus Land Products: 503 Server Error: Service Temporarily Unavailable for url: https://land.copernicus.eu/en/products",
     "Eionet: 503 Server Error: Service Temporarily Unavailable for url: https://www.eionet.europa.eu/",

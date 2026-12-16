@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-15T00:09:37.023909+00:00",
+  "updated_at": "2026-12-16T01:48:47.747060+00:00",
   "items": [
     {
       "id": "a59501af9cabcc31",
@@ -572,6 +572,36 @@
       "first_seen": "2026-10-22T10:58:28.537908+00:00"
     },
     {
+      "id": "3fcd5a9311c6b243",
+      "source": "Copernicus Data Space News",
+      "kind": "eo",
+      "title": "December 15, 2026 CDSE JupyterLab now uses the openEO Community Samples System updates Read article",
+      "url": "https://dataspace.copernicus.eu/news/2026-12-15-cdse-jupyterlab-now-uses-openeo-community-samples",
+      "summary": "December 15, 2026 CDSE JupyterLab now uses the openEO Community Samples System updates Read article",
+      "potential": "YÜKSEK — Teknik öğrenme, Türkiye uygulaması ve CV/makale çıktısına dönüşme potansiyeli var.",
+      "first_seen": "2026-12-16T01:48:47.747060+00:00"
+    },
+    {
+      "id": "4e19c9c32dbe2888",
+      "source": "Copernicus Data Space News",
+      "kind": "eo",
+      "title": "December 15, 2026 Copernicus Sentinel-3B unavailability notice for IP Manoeuvre #170 planned on 16/12/2026 [DOY 350] Operational ESA news Sentinel-3 Read article",
+      "url": "https://dataspace.copernicus.eu/news/2026-12-15-copernicus-sentinel-3b-unavailability-notice-ip-manoeuvre-170-planned-16122026-doy",
+      "summary": "December 15, 2026 Copernicus Sentinel-3B unavailability notice for IP Manoeuvre #170 planned on 16/12/2026 [DOY 350] Operational ESA news Sentinel-3 Read article",
+      "potential": "YÜKSEK — Teknik öğrenme, Türkiye uygulaması ve CV/makale çıktısına dönüşme potansiyeli var.",
+      "first_seen": "2026-12-16T01:48:47.747060+00:00"
+    },
+    {
+      "id": "7cb4d0c1196c4e74",
+      "source": "Copernicus Data Space News",
+      "kind": "eo",
+      "title": "December 15, 2026 following Copernicus Sentinel-3A unavailability notice for IP Manoeuvre #168 planned on 16/12/2026 [DOY 350] Operational ESA news Sentinel-3 Read article",
+      "url": "https://dataspace.copernicus.eu/news/2026-12-15-following-copernicus-sentinel-3a-unavailability-notice-ip-manoeuvre-168-planned",
+      "summary": "December 15, 2026 following Copernicus Sentinel-3A unavailability notice for IP Manoeuvre #168 planned on 16/12/2026 [DOY 350] Operational ESA news Sentinel-3 Read article",
+      "potential": "YÜKSEK — Teknik öğrenme, Türkiye uygulaması ve CV/makale çıktısına dönüşme potansiyeli var.",
+      "first_seen": "2026-12-16T01:48:47.747060+00:00"
+    },
+    {
       "id": "4e6c85c5d4c6f58c",
       "source": "Copernicus Data Space News",
       "kind": "eo",
@@ -1098,36 +1128,6 @@
       "title": "October 20, 2026 Copernicus Sentinel-3A unavailability notice for IP #163 planned on 21/10/2026 [DOY 294] Operational ESA news Sentinel-3 Read article",
       "url": "https://dataspace.copernicus.eu/news/2026-10-20-copernicus-sentinel-3a-unavailability-notice-ip-163-planned-21102026-doy-294",
       "summary": "October 20, 2026 Copernicus Sentinel-3A unavailability notice for IP #163 planned on 21/10/2026 [DOY 294] Operational ESA news Sentinel-3 Read article",
-      "potential": "YÜKSEK — Teknik öğrenme, Türkiye uygulaması ve CV/makale çıktısına dönüşme potansiyeli var.",
-      "first_seen": "2026-10-22T10:58:28.537908+00:00"
-    },
-    {
-      "id": "29da5473f9622214",
-      "source": "Copernicus Data Space News",
-      "kind": "eo",
-      "title": "October 16, 2026 New SFEOS STAC catalogue endpoint General New feature Read article",
-      "url": "https://dataspace.copernicus.eu/news/2026-10-16-new-sfeos-stac-catalogue-endpoint",
-      "summary": "October 16, 2026 New SFEOS STAC catalogue endpoint General New feature Read article",
-      "potential": "YÜKSEK — Teknik öğrenme, Türkiye uygulaması ve CV/makale çıktısına dönüşme potansiyeli var.",
-      "first_seen": "2026-10-22T10:58:28.537908+00:00"
-    },
-    {
-      "id": "46e1224b32f67d7d",
-      "source": "Copernicus Data Space News",
-      "kind": "eo",
-      "title": "October 15, 2026 New openEO Community Example: Analyse Earthquake-Induced Deformation with Sentinel-1 Interferograms General Use cases Sentinel-1 Read article",
-      "url": "https://dataspace.copernicus.eu/news/2026-10-15-new-openeo-community-example-analyse-earthquake-induced-deformation-sentinel-1",
-      "summary": "October 15, 2026 New openEO Community Example: Analyse Earthquake-Induced Deformation with Sentinel-1 Interferograms General Use cases Sentinel-1 Read article",
-      "potential": "YÜKSEK — Teknik öğrenme, Türkiye uygulaması ve CV/makale çıktısına dönüşme potansiyeli var.",
-      "first_seen": "2026-10-22T10:58:28.537908+00:00"
-    },
-    {
-      "id": "ffdca680a29747cc",
-      "source": "Copernicus Data Space News",
-      "kind": "eo",
-      "title": "October 14, 2026 New openEO Community Example: Detect Harvest Timing with Sentinel-1 SAR Coherence General Use cases Sentinel-1 Read article",
-      "url": "https://dataspace.copernicus.eu/news/2026-10-14-new-openeo-community-example-detect-harvest-timing-sentinel-1-sar-coherence",
-      "summary": "October 14, 2026 New openEO Community Example: Detect Harvest Timing with Sentinel-1 SAR Coherence General Use cases Sentinel-1 Read article",
       "potential": "YÜKSEK — Teknik öğrenme, Türkiye uygulaması ve CV/makale çıktısına dönüşme potansiyeli var.",
       "first_seen": "2026-10-22T10:58:28.537908+00:00"
     },
@@ -1833,15 +1833,15 @@
     }
   ],
   "lesson": {
-    "topic": "Eionet ve Reportnet: verinin kurumsal yolculuğu",
-    "category": "EEA / Veri Yönetişimi",
-    "what": "Eionet, Avrupa Çevre Ajansı ile üye ve işbirliği ülkelerindeki kurumları birbirine bağlayan çevre bilgi ağıdır. Reportnet ise çevresel raporlama ve veri akışlarının yürütülmesinde kullanılan altyapıdır. Burada konu yalnız teknik veri formatı değil; veri sorumluluğu, raporlama takvimi, kalite ve kurumsal iş akışıdır.",
-    "why": "AÇA’da çalışmak isteyen bir CBS/EO uzmanı için yalnız uydu analizi bilmek yeterli değildir. Verinin ulusal kurumdan Avrupa düzeyindeki değerlendirmeye nasıl ulaştığını anlamak, Eionet ekosistemini kavramanın temelidir.",
-    "access": "Eionet/Reportnet sayfalarındaki dataflow ve raporlama kaynakları üzerinden hangi çevre temasının hangi veri akışıyla raporlandığını inceleyebilirsin.",
-    "you": "Bakanlık deneyimini teknik CBS becerisiyle birleştirebileceğin alan tam olarak burası. Ulusal veri üretimi ile Avrupa çevre veri yönetişimi arasındaki köprüyü öğrenmek SNE profiline doğrudan katkı sağlar.",
-    "idea": "Bir çevre temasını seçip Türkiye’deki veri üretim zinciri ile ilgili Eionet/Reportnet veri akışını süreç, veri modeli ve CBS birlikte çalışabilirliği açısından eşleştir.",
-    "concepts": "Eionet · dataflow · reporting obligation · data governance",
-    "url": "https://www.eionet.europa.eu/reportnet/dataflows"
+    "topic": "Sentinel-3: kıyı ve çevre izlemede farklı ölçek",
+    "category": "Sentinel / Okyanus-Kara",
+    "what": "Sentinel-3; okyanus rengi, kara/deniz yüzey sıcaklığı ve yüzey özelliklerini izleyen çok sensörlü bir görevdir. Sentinel-2 kadar yüksek mekânsal çözünürlük hedeflemez; bunun yerine geniş alanı sık tekrarlarla gözlemek çevresel zaman serileri için avantaj sağlar.",
+    "why": "Bir sensörün “daha yüksek çözünürlüklü” olması her zaman daha iyi olduğu anlamına gelmez. Kıyı su kalitesi gibi konularda Sentinel-2 mekânsal ayrıntı sağlarken Sentinel-3 daha sık ve geniş ölçekli çevresel gözlem sağlayabilir.",
+    "access": "CDSE üzerinden Sentinel-3 koleksiyonları keşfedilebilir ve indirilebilir. Ürün seçerken sensör ve ürün tipini araştırma sorusuna göre ayırmak gerekir.",
+    "you": "İzmir Körfezi çalışmanda Sentinel-2 tabanlı göstergelerin yanına Sentinel-3 deniz rengi ürünlerini eklemek, tek sensörlü analizden çok-sensörlü bir çalışmaya geçiş sağlar.",
+    "idea": "İzmir Körfezi için Sentinel-2 ve Sentinel-3 tabanlı klorofil göstergelerinin mekânsal ve zamansal uyumunu istasyon verileriyle değerlendir.",
+    "concepts": "OLCI · SLSTR · ocean colour · temporal resolution",
+    "url": "https://dataspace.copernicus.eu/explore-data/data-collections/sentinel-data/sentinel-3"
   },
   "curriculum": [
     {
@@ -1940,7 +1940,7 @@
     }
   ],
   "errors": [
-    "AÇA Türkiye: HTTPSConnectionPool(host='aca.csb.gov.tr', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='aca.csb.gov.tr', port=443) at 0x71e83d4371a0>, 'Connection to aca.csb.gov.tr timed out. (connect timeout=35)'))",
+    "AÇA Türkiye: HTTPSConnectionPool(host='aca.csb.gov.tr', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='aca.csb.gov.tr', port=443) at 0x79292eff52e0>, 'Connection to aca.csb.gov.tr timed out. (connect timeout=35)'))",
     "Copernicus Land News: 503 Server Error: Service Temporarily Unavailable for url: https://land.copernicus.eu/en/news",
     "Copernicus Land Products: 503 Server Error: Service Temporarily Unavailable for url: https://land.copernicus.eu/en/products",
     "Eionet: 503 Server Error: Service Temporarily Unavailable for url: https://www.eionet.europa.eu/",

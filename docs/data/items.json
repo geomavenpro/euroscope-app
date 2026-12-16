@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16T01:48:47.747060+00:00",
+  "updated_at": "2026-12-16T16:35:49.531994+00:00",
   "items": [
     {
       "id": "a59501af9cabcc31",
@@ -430,6 +430,236 @@
       "summary": "Expert - Data Management - Contract Agent (FG IV)",
       "potential": "YÜKSEK — EEA/AÇA kariyer fırsatı olabilir. CBS, Earth Observation, çevre verisi ve uzmanlık şartlarını kontrol et.",
       "first_seen": "2026-12-05T15:01:39.047279+00:00"
+    },
+    {
+      "id": "b9beac2b86ef569c",
+      "source": "Copernicus Land News",
+      "kind": "eo",
+      "title": "Ask Copernicus Observia",
+      "url": "https://land.copernicus.eu/en/ask-observia-ai",
+      "summary": "Ask Copernicus Observia",
+      "potential": "ORTA — Somut veri, yöntem veya uygulama örneği içeriyorsa teknik nota ya da küçük uygulamaya dönüştürülebilir.",
+      "first_seen": "2026-12-16T16:35:49.531994+00:00"
+    },
+    {
+      "id": "4adb17ff773b01f1",
+      "source": "Copernicus Land News",
+      "kind": "eo",
+      "title": "Production updates",
+      "url": "https://land.copernicus.eu/en/production-updates",
+      "summary": "Production updates",
+      "potential": "YÜKSEK — Teknik öğrenme, Türkiye uygulaması ve CV/makale çıktısına dönüşme potansiyeli var.",
+      "first_seen": "2026-12-16T16:35:49.531994+00:00"
+    },
+    {
+      "id": "c0ac9b6be5b6b31d",
+      "source": "Copernicus Land News",
+      "kind": "eo",
+      "title": "Dataset catalogue",
+      "url": "https://land.copernicus.eu/en/dataset-catalog",
+      "summary": "Dataset catalogue",
+      "potential": "YÜKSEK — Teknik öğrenme, Türkiye uygulaması ve CV/makale çıktısına dönüşme potansiyeli var.",
+      "first_seen": "2026-12-16T16:35:49.531994+00:00"
+    },
+    {
+      "id": "f266086c32aecc03",
+      "source": "Copernicus Land News",
+      "kind": "eo",
+      "title": "From the surface to the roots: Copernicus expands soil moisture monitoring worldwide",
+      "url": "https://land.copernicus.eu/en/news/from-the-surface-to-the-roots-copernicus-expands-soil-moisture-monitoring-worldwide",
+      "summary": "From the surface to the roots: Copernicus expands soil moisture monitoring worldwide",
+      "potential": "ORTA — Somut veri, yöntem veya uygulama örneği içeriyorsa teknik nota ya da küçük uygulamaya dönüştürülebilir.",
+      "first_seen": "2026-12-16T16:35:49.531994+00:00"
+    },
+    {
+      "id": "28e6c89e2dcf948f",
+      "source": "Copernicus Land News",
+      "kind": "eo",
+      "title": "New product release: Protected Areas 2021",
+      "url": "https://land.copernicus.eu/en/news/new-product-release-protected-areas-2021",
+      "summary": "New product release: Protected Areas 2021",
+      "potential": "YÜKSEK — Teknik öğrenme, Türkiye uygulaması ve CV/makale çıktısına dönüşme potansiyeli var.",
+      "first_seen": "2026-12-16T16:35:49.531994+00:00"
+    },
+    {
+      "id": "8d95b2724ed513ab",
+      "source": "Copernicus Land News",
+      "kind": "eo",
+      "title": "Product update: European Ground Motion Service 2025",
+      "url": "https://land.copernicus.eu/en/news/product-update-european-ground-motion-service-2025",
+      "summary": "Product update: European Ground Motion Service 2025",
+      "potential": "YÜKSEK — Teknik öğrenme, Türkiye uygulaması ve CV/makale çıktısına dönüşme potansiyeli var.",
+      "first_seen": "2026-12-16T16:35:49.531994+00:00"
+    },
+    {
+      "id": "ac3f335493561d93",
+      "source": "Copernicus Land News",
+      "kind": "eo",
+      "title": "Sentinel-3C: keeping watch over a changing planet",
+      "url": "https://land.copernicus.eu/en/news/sentinel-3c-keeping-watch-over-a-changing-planet",
+      "summary": "Sentinel-3C: keeping watch over a changing planet",
+      "potential": "YÜKSEK — Teknik öğrenme, Türkiye uygulaması ve CV/makale çıktısına dönüşme potansiyeli var.",
+      "first_seen": "2026-12-16T16:35:49.531994+00:00"
+    },
+    {
+      "id": "166b17c875f4e0e4",
+      "source": "Copernicus Land News",
+      "kind": "eo",
+      "title": "Tracking change where it matters most: High Resolution Hot Spot Monitoring II delivers new land cover change data up to 2024",
+      "url": "https://land.copernicus.eu/en/news/tracking-change-where-it-matters-most-high-resolution-hot-spot-monitoring-ii-delivers-new-land-cover-change-data-up-to-2024",
+      "summary": "Tracking change where it matters most: High Resolution Hot Spot Monitoring II delivers new land cover change data up to 2024",
+      "potential": "YÜKSEK — Teknik öğrenme, Türkiye uygulaması ve CV/makale çıktısına dönüşme potansiyeli var.",
+      "first_seen": "2026-12-16T16:35:49.531994+00:00"
+    },
+    {
+      "id": "1344d3f56d049732",
+      "source": "Copernicus Land News",
+      "kind": "eo",
+      "title": "New contract signed for future production and consolidation of the Riparian and Coastal Zones products",
+      "url": "https://land.copernicus.eu/en/news/new-contract-signed-for-future-production-and-consolidation-of-the-riparian-and-coastal-zones-products",
+      "summary": "New contract signed for future production and consolidation of the Riparian and Coastal Zones products",
+      "potential": "YÜKSEK — Teknik öğrenme, Türkiye uygulaması ve CV/makale çıktısına dönüşme potansiyeli var.",
+      "first_seen": "2026-12-16T16:35:49.531994+00:00"
+    },
+    {
+      "id": "7a33c3d2193bc550",
+      "source": "Copernicus Land News",
+      "kind": "eo",
+      "title": "JRC launches market consultation survey and announces upcoming procurement for the Copernicus Land Monitoring Service Global Component",
+      "url": "https://land.copernicus.eu/en/news/jrc-launches-market-consultation-survey-and-announces-upcoming-procurement-for-the-copernicus-land-monitoring-service-global-component",
+      "summary": "JRC launches market consultation survey and announces upcoming procurement for the Copernicus Land Monitoring Service Global Component",
+      "potential": "ORTA — Somut veri, yöntem veya uygulama örneği içeriyorsa teknik nota ya da küçük uygulamaya dönüştürülebilir.",
+      "first_seen": "2026-12-16T16:35:49.531994+00:00"
+    },
+    {
+      "id": "865b4bbac29a1e7e",
+      "source": "Copernicus Land News",
+      "kind": "eo",
+      "title": "Product update: High Resolution Vegetated Land Cover Characteristics 2024",
+      "url": "https://land.copernicus.eu/en/news/product-update-high-resolution-vegetated-land-cover-characteristics-2024",
+      "summary": "Product update: High Resolution Vegetated Land Cover Characteristics 2024",
+      "potential": "YÜKSEK — Teknik öğrenme, Türkiye uygulaması ve CV/makale çıktısına dönüşme potansiyeli var.",
+      "first_seen": "2026-12-16T16:35:49.531994+00:00"
+    },
+    {
+      "id": "0a6aae35cdcaca2d",
+      "source": "Copernicus Land News",
+      "kind": "eo",
+      "title": "Product update: Medium Resolution Vegetation Phenology and Productivity Version 5.0",
+      "url": "https://land.copernicus.eu/en/news/product-update-medium-resolution-vegetation-phenology-and-productivity-version-5.0",
+      "summary": "Product update: Medium Resolution Vegetation Phenology and Productivity Version 5.0",
+      "potential": "YÜKSEK — Teknik öğrenme, Türkiye uygulaması ve CV/makale çıktısına dönüşme potansiyeli var.",
+      "first_seen": "2026-12-16T16:35:49.531994+00:00"
+    },
+    {
+      "id": "2efe8a1398701e9b",
+      "source": "Copernicus Land News",
+      "kind": "eo",
+      "title": "Land Service signs new Inland Water Working Group contract",
+      "url": "https://land.copernicus.eu/en/news/land-service-signs-new-inland-water-working-group-contract",
+      "summary": "Land Service signs new Inland Water Working Group contract",
+      "potential": "ORTA — Somut veri, yöntem veya uygulama örneği içeriyorsa teknik nota ya da küçük uygulamaya dönüştürülebilir.",
+      "first_seen": "2026-12-16T16:35:49.531994+00:00"
+    },
+    {
+      "id": "031ff9d2d3ffdb7d",
+      "source": "Copernicus Land Products",
+      "kind": "learn",
+      "title": "Ask Copernicus Observia",
+      "url": "https://land.copernicus.eu/en/ask-observia-ai",
+      "summary": "Ask Copernicus Observia",
+      "potential": "ORTA — Somut veri, yöntem veya uygulama örneği içeriyorsa teknik nota ya da küçük uygulamaya dönüştürülebilir.",
+      "first_seen": "2026-12-16T16:35:49.531994+00:00"
+    },
+    {
+      "id": "ed8798bf8b4a5a25",
+      "source": "Copernicus Land Products",
+      "kind": "learn",
+      "title": "Production updates",
+      "url": "https://land.copernicus.eu/en/production-updates",
+      "summary": "Production updates",
+      "potential": "YÜKSEK — Teknik öğrenme, Türkiye uygulaması ve CV/makale çıktısına dönüşme potansiyeli var.",
+      "first_seen": "2026-12-16T16:35:49.531994+00:00"
+    },
+    {
+      "id": "aebe4cccc600a211",
+      "source": "Copernicus Land Products",
+      "kind": "learn",
+      "title": "Dataset catalogue",
+      "url": "https://land.copernicus.eu/en/dataset-catalog",
+      "summary": "Dataset catalogue",
+      "potential": "YÜKSEK — Teknik öğrenme, Türkiye uygulaması ve CV/makale çıktısına dönüşme potansiyeli var.",
+      "first_seen": "2026-12-16T16:35:49.531994+00:00"
+    },
+    {
+      "id": "d091f1cb5b76415c",
+      "source": "Copernicus Land Products",
+      "kind": "learn",
+      "title": "Full-coverage Land Cover & Use",
+      "url": "https://land.copernicus.eu/en/products?tab=full_coverage_land_cover__use",
+      "summary": "Full-coverage Land Cover & Use",
+      "potential": "YÜKSEK — Teknik öğrenme, Türkiye uygulaması ve CV/makale çıktısına dönüşme potansiyeli var.",
+      "first_seen": "2026-12-16T16:35:49.531994+00:00"
+    },
+    {
+      "id": "869f7b25757bd61f",
+      "source": "Copernicus Land Products",
+      "kind": "learn",
+      "title": "Land Cover & Use in Priority Areas",
+      "url": "https://land.copernicus.eu/en/products?tab=land_cover__use_in_priority_areas",
+      "summary": "Land Cover & Use in Priority Areas",
+      "potential": "YÜKSEK — Teknik öğrenme, Türkiye uygulaması ve CV/makale çıktısına dönüşme potansiyeli var.",
+      "first_seen": "2026-12-16T16:35:49.531994+00:00"
+    },
+    {
+      "id": "0b6d981489f36013",
+      "source": "Copernicus Land Products",
+      "kind": "learn",
+      "title": "Ground Motion Data",
+      "url": "https://land.copernicus.eu/en/products?tab=ground_motion_data",
+      "summary": "Ground Motion Data",
+      "potential": "ORTA — Somut veri, yöntem veya uygulama örneği içeriyorsa teknik nota ya da küçük uygulamaya dönüştürülebilir.",
+      "first_seen": "2026-12-16T16:35:49.531994+00:00"
+    },
+    {
+      "id": "3ed5dcc6d429c170",
+      "source": "Copernicus Land Products",
+      "kind": "learn",
+      "title": "Global Dynamic Land Cover",
+      "url": "https://land.copernicus.eu/en/products/global-dynamic-land-cover",
+      "summary": "Global Dynamic Land Cover",
+      "potential": "YÜKSEK — Teknik öğrenme, Türkiye uygulaması ve CV/makale çıktısına dönüşme potansiyeli var.",
+      "first_seen": "2026-12-16T16:35:49.531994+00:00"
+    },
+    {
+      "id": "9fb8d41a04d80301",
+      "source": "Copernicus Land Products",
+      "kind": "learn",
+      "title": "CORINE Land Cover",
+      "url": "https://land.copernicus.eu/en/products/corine-land-cover",
+      "summary": "Pan-European land cover inventory CORINE Land Cover",
+      "potential": "YÜKSEK — Teknik öğrenme, Türkiye uygulaması ve CV/makale çıktısına dönüşme potansiyeli var.",
+      "first_seen": "2026-12-16T16:35:49.531994+00:00"
+    },
+    {
+      "id": "c9a31a432b16e72b",
+      "source": "Copernicus Land Products",
+      "kind": "learn",
+      "title": "Water Bodies",
+      "url": "https://land.copernicus.eu/en/products/water-bodies",
+      "summary": "Water Bodies",
+      "potential": "ORTA — Somut veri, yöntem veya uygulama örneği içeriyorsa teknik nota ya da küçük uygulamaya dönüştürülebilir.",
+      "first_seen": "2026-12-16T16:35:49.531994+00:00"
+    },
+    {
+      "id": "e3ea0924ce8b70ca",
+      "source": "Copernicus Land Products",
+      "kind": "learn",
+      "title": "Soil Moisture",
+      "url": "https://land.copernicus.eu/en/products/soil-moisture",
+      "summary": "Global and European Soil Moisture product group:",
+      "potential": "ORTA — Somut veri, yöntem veya uygulama örneği içeriyorsa teknik nota ya da küçük uygulamaya dönüştürülebilir.",
+      "first_seen": "2026-12-16T16:35:49.531994+00:00"
     },
     {
       "id": "db548058b8fb7d8c",
@@ -1532,6 +1762,16 @@
       "first_seen": "2026-10-24T15:13:22.712742+00:00"
     },
     {
+      "id": "46c32677111bcfff",
+      "source": "Copernicus Data Space APIs",
+      "kind": "learn",
+      "title": "Vegetation Seasonal Trajectories",
+      "url": "https://documentation.dataspace.copernicus.eu/APIs/SentinelHub/Data/clms/bio-geophysical-parameters/vegetation/vegetation-seasonal-trajectories.html",
+      "summary": "Vegetation Seasonal Trajectories",
+      "potential": "ORTA — Somut veri, yöntem veya uygulama örneği içeriyorsa teknik nota ya da küçük uygulamaya dönüştürülebilir.",
+      "first_seen": "2026-12-16T16:35:49.531994+00:00"
+    },
+    {
       "id": "91b1a2cfd934166f",
       "source": "Copernicus Data Space APIs",
       "kind": "learn",
@@ -1820,28 +2060,18 @@
       "summary": "Synchronous OpenEO API",
       "potential": "YÜKSEK — Teknik öğrenme, Türkiye uygulaması ve CV/makale çıktısına dönüşme potansiyeli var.",
       "first_seen": "2026-10-24T15:13:22.712742+00:00"
-    },
-    {
-      "id": "eeb36fce65c77020",
-      "source": "Copernicus Data Space APIs",
-      "kind": "learn",
-      "title": "API Reference",
-      "url": "https://documentation.dataspace.copernicus.eu/APIs/SentinelHub/ApiReference.html",
-      "summary": "API Reference",
-      "potential": "YÜKSEK — Teknik öğrenme, Türkiye uygulaması ve CV/makale çıktısına dönüşme potansiyeli var.",
-      "first_seen": "2026-10-24T15:13:22.712742+00:00"
     }
   ],
   "lesson": {
-    "topic": "Sentinel-3: kıyı ve çevre izlemede farklı ölçek",
-    "category": "Sentinel / Okyanus-Kara",
-    "what": "Sentinel-3; okyanus rengi, kara/deniz yüzey sıcaklığı ve yüzey özelliklerini izleyen çok sensörlü bir görevdir. Sentinel-2 kadar yüksek mekânsal çözünürlük hedeflemez; bunun yerine geniş alanı sık tekrarlarla gözlemek çevresel zaman serileri için avantaj sağlar.",
-    "why": "Bir sensörün “daha yüksek çözünürlüklü” olması her zaman daha iyi olduğu anlamına gelmez. Kıyı su kalitesi gibi konularda Sentinel-2 mekânsal ayrıntı sağlarken Sentinel-3 daha sık ve geniş ölçekli çevresel gözlem sağlayabilir.",
-    "access": "CDSE üzerinden Sentinel-3 koleksiyonları keşfedilebilir ve indirilebilir. Ürün seçerken sensör ve ürün tipini araştırma sorusuna göre ayırmak gerekir.",
-    "you": "İzmir Körfezi çalışmanda Sentinel-2 tabanlı göstergelerin yanına Sentinel-3 deniz rengi ürünlerini eklemek, tek sensörlü analizden çok-sensörlü bir çalışmaya geçiş sağlar.",
-    "idea": "İzmir Körfezi için Sentinel-2 ve Sentinel-3 tabanlı klorofil göstergelerinin mekânsal ve zamansal uyumunu istasyon verileriyle değerlendir.",
-    "concepts": "OLCI · SLSTR · ocean colour · temporal resolution",
-    "url": "https://dataspace.copernicus.eu/explore-data/data-collections/sentinel-data/sentinel-3"
+    "topic": "openEO: veriyi indirmeden analiz etmek",
+    "category": "API / Bulut İşleme",
+    "what": "openEO, Earth Observation verilerini standart bir API üzerinden sunucu tarafında işlemek için geliştirilmiş açık bir arayüzdür. Kullanıcı veri küpünü, mekânsal-zamansal filtreleri ve işlemleri tanımlar; hesaplama verinin bulunduğu altyapıda yapılır.",
+    "why": "STAC/OData ile openEO aynı iş değildir. STAC ve OData ağırlıklı olarak veri keşfi/katalog erişimi sağlarken openEO analiz sürecini de tanımlayabilir. Bu ayrımı bilmek CDSE ekosistemini gerçekten anlamanın temelidir.",
+    "access": "Python istemcisiyle bir backend’e bağlanıp koleksiyonları listeleyebilir, AOI/tarih seçebilir, bant işlemleri ve zamansal indirgeme yapabilir ve sonuç işi oluşturabilirsin.",
+    "you": "GEE deneyimini Copernicus’un kendi ekosistemine taşımanın en mantıklı yollarından biri. CV’de yalnız “Sentinel kullandım” yerine bulut tabanlı EO processing workflow gösterebilirsin.",
+    "idea": "Bir Sentinel-2 indeks zaman serisini hem GEE hem openEO ile üret; veri seçimi, kod yapısı, tekrarlanabilirlik ve işlem yaklaşımını teknik olarak karşılaştır.",
+    "concepts": "data cube · process graph · batch job · backend",
+    "url": "https://documentation.dataspace.copernicus.eu/APIs/openEO.html"
   },
   "curriculum": [
     {
@@ -1940,9 +2170,7 @@
     }
   ],
   "errors": [
-    "AÇA Türkiye: HTTPSConnectionPool(host='aca.csb.gov.tr', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='aca.csb.gov.tr', port=443) at 0x79292eff52e0>, 'Connection to aca.csb.gov.tr timed out. (connect timeout=35)'))",
-    "Copernicus Land News: 503 Server Error: Service Temporarily Unavailable for url: https://land.copernicus.eu/en/news",
-    "Copernicus Land Products: 503 Server Error: Service Temporarily Unavailable for url: https://land.copernicus.eu/en/products",
+    "AÇA Türkiye: HTTPSConnectionPool(host='aca.csb.gov.tr', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='aca.csb.gov.tr', port=443) at 0x79d5e1bef1d0>, 'Connection to aca.csb.gov.tr timed out. (connect timeout=35)'))",
     "Eionet: 503 Server Error: Service Temporarily Unavailable for url: https://www.eionet.europa.eu/",
     "Eionet Dataflows: 503 Server Error: Service Temporarily Unavailable for url: https://www.eionet.europa.eu/reportnet/dataflows"
   ]

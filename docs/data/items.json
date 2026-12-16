@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16T16:35:49.531994+00:00",
+  "updated_at": "2026-12-16T23:42:11.811396+00:00",
   "items": [
     {
       "id": "a59501af9cabcc31",
@@ -2170,7 +2170,7 @@
     }
   ],
   "errors": [
-    "AÇA Türkiye: HTTPSConnectionPool(host='aca.csb.gov.tr', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='aca.csb.gov.tr', port=443) at 0x79d5e1bef1d0>, 'Connection to aca.csb.gov.tr timed out. (connect timeout=35)'))",
+    "AÇA Türkiye: HTTPSConnectionPool(host='aca.csb.gov.tr', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='aca.csb.gov.tr', port=443) at 0x779e5802e840>, 'Connection to aca.csb.gov.tr timed out. (connect timeout=35)'))",
     "Eionet: 503 Server Error: Service Temporarily Unavailable for url: https://www.eionet.europa.eu/",
     "Eionet Dataflows: 503 Server Error: Service Temporarily Unavailable for url: https://www.eionet.europa.eu/reportnet/dataflows"
   ]

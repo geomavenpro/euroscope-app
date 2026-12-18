@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18T11:51:55.402210+00:00",
+  "updated_at": "2026-12-18T17:14:58.983800+00:00",
   "items": [
     {
       "id": "a59501af9cabcc31",
@@ -430,6 +430,136 @@
       "summary": "Expert - Data Management - Contract Agent (FG IV)",
       "potential": "YÜKSEK — EEA/AÇA kariyer fırsatı olabilir. CBS, Earth Observation, çevre verisi ve uzmanlık şartlarını kontrol et.",
       "first_seen": "2026-12-05T15:01:39.047279+00:00"
+    },
+    {
+      "id": "b9beac2b86ef569c",
+      "source": "Copernicus Land News",
+      "kind": "eo",
+      "title": "Ask Copernicus Observia",
+      "url": "https://land.copernicus.eu/en/ask-observia-ai",
+      "summary": "Ask Copernicus Observia",
+      "potential": "ORTA — Somut veri, yöntem veya uygulama örneği içeriyorsa teknik nota ya da küçük uygulamaya dönüştürülebilir.",
+      "first_seen": "2026-12-18T17:14:58.983800+00:00"
+    },
+    {
+      "id": "4adb17ff773b01f1",
+      "source": "Copernicus Land News",
+      "kind": "eo",
+      "title": "Production updates",
+      "url": "https://land.copernicus.eu/en/production-updates",
+      "summary": "Production updates",
+      "potential": "YÜKSEK — Teknik öğrenme, Türkiye uygulaması ve CV/makale çıktısına dönüşme potansiyeli var.",
+      "first_seen": "2026-12-18T17:14:58.983800+00:00"
+    },
+    {
+      "id": "c0ac9b6be5b6b31d",
+      "source": "Copernicus Land News",
+      "kind": "eo",
+      "title": "Dataset catalogue",
+      "url": "https://land.copernicus.eu/en/dataset-catalog",
+      "summary": "Dataset catalogue",
+      "potential": "YÜKSEK — Teknik öğrenme, Türkiye uygulaması ve CV/makale çıktısına dönüşme potansiyeli var.",
+      "first_seen": "2026-12-18T17:14:58.983800+00:00"
+    },
+    {
+      "id": "f266086c32aecc03",
+      "source": "Copernicus Land News",
+      "kind": "eo",
+      "title": "From the surface to the roots: Copernicus expands soil moisture monitoring worldwide",
+      "url": "https://land.copernicus.eu/en/news/from-the-surface-to-the-roots-copernicus-expands-soil-moisture-monitoring-worldwide",
+      "summary": "From the surface to the roots: Copernicus expands soil moisture monitoring worldwide",
+      "potential": "ORTA — Somut veri, yöntem veya uygulama örneği içeriyorsa teknik nota ya da küçük uygulamaya dönüştürülebilir.",
+      "first_seen": "2026-12-18T17:14:58.983800+00:00"
+    },
+    {
+      "id": "28e6c89e2dcf948f",
+      "source": "Copernicus Land News",
+      "kind": "eo",
+      "title": "New product release: Protected Areas 2021",
+      "url": "https://land.copernicus.eu/en/news/new-product-release-protected-areas-2021",
+      "summary": "New product release: Protected Areas 2021",
+      "potential": "YÜKSEK — Teknik öğrenme, Türkiye uygulaması ve CV/makale çıktısına dönüşme potansiyeli var.",
+      "first_seen": "2026-12-18T17:14:58.983800+00:00"
+    },
+    {
+      "id": "8d95b2724ed513ab",
+      "source": "Copernicus Land News",
+      "kind": "eo",
+      "title": "Product update: European Ground Motion Service 2025",
+      "url": "https://land.copernicus.eu/en/news/product-update-european-ground-motion-service-2025",
+      "summary": "Product update: European Ground Motion Service 2025",
+      "potential": "YÜKSEK — Teknik öğrenme, Türkiye uygulaması ve CV/makale çıktısına dönüşme potansiyeli var.",
+      "first_seen": "2026-12-18T17:14:58.983800+00:00"
+    },
+    {
+      "id": "ac3f335493561d93",
+      "source": "Copernicus Land News",
+      "kind": "eo",
+      "title": "Sentinel-3C: keeping watch over a changing planet",
+      "url": "https://land.copernicus.eu/en/news/sentinel-3c-keeping-watch-over-a-changing-planet",
+      "summary": "Sentinel-3C: keeping watch over a changing planet",
+      "potential": "YÜKSEK — Teknik öğrenme, Türkiye uygulaması ve CV/makale çıktısına dönüşme potansiyeli var.",
+      "first_seen": "2026-12-18T17:14:58.983800+00:00"
+    },
+    {
+      "id": "166b17c875f4e0e4",
+      "source": "Copernicus Land News",
+      "kind": "eo",
+      "title": "Tracking change where it matters most: High Resolution Hot Spot Monitoring II delivers new land cover change data up to 2024",
+      "url": "https://land.copernicus.eu/en/news/tracking-change-where-it-matters-most-high-resolution-hot-spot-monitoring-ii-delivers-new-land-cover-change-data-up-to-2024",
+      "summary": "Tracking change where it matters most: High Resolution Hot Spot Monitoring II delivers new land cover change data up to 2024",
+      "potential": "YÜKSEK — Teknik öğrenme, Türkiye uygulaması ve CV/makale çıktısına dönüşme potansiyeli var.",
+      "first_seen": "2026-12-18T17:14:58.983800+00:00"
+    },
+    {
+      "id": "1344d3f56d049732",
+      "source": "Copernicus Land News",
+      "kind": "eo",
+      "title": "New contract signed for future production and consolidation of the Riparian and Coastal Zones products",
+      "url": "https://land.copernicus.eu/en/news/new-contract-signed-for-future-production-and-consolidation-of-the-riparian-and-coastal-zones-products",
+      "summary": "New contract signed for future production and consolidation of the Riparian and Coastal Zones products",
+      "potential": "YÜKSEK — Teknik öğrenme, Türkiye uygulaması ve CV/makale çıktısına dönüşme potansiyeli var.",
+      "first_seen": "2026-12-18T17:14:58.983800+00:00"
+    },
+    {
+      "id": "7a33c3d2193bc550",
+      "source": "Copernicus Land News",
+      "kind": "eo",
+      "title": "JRC launches market consultation survey and announces upcoming procurement for the Copernicus Land Monitoring Service Global Component",
+      "url": "https://land.copernicus.eu/en/news/jrc-launches-market-consultation-survey-and-announces-upcoming-procurement-for-the-copernicus-land-monitoring-service-global-component",
+      "summary": "JRC launches market consultation survey and announces upcoming procurement for the Copernicus Land Monitoring Service Global Component",
+      "potential": "ORTA — Somut veri, yöntem veya uygulama örneği içeriyorsa teknik nota ya da küçük uygulamaya dönüştürülebilir.",
+      "first_seen": "2026-12-18T17:14:58.983800+00:00"
+    },
+    {
+      "id": "865b4bbac29a1e7e",
+      "source": "Copernicus Land News",
+      "kind": "eo",
+      "title": "Product update: High Resolution Vegetated Land Cover Characteristics 2024",
+      "url": "https://land.copernicus.eu/en/news/product-update-high-resolution-vegetated-land-cover-characteristics-2024",
+      "summary": "Product update: High Resolution Vegetated Land Cover Characteristics 2024",
+      "potential": "YÜKSEK — Teknik öğrenme, Türkiye uygulaması ve CV/makale çıktısına dönüşme potansiyeli var.",
+      "first_seen": "2026-12-18T17:14:58.983800+00:00"
+    },
+    {
+      "id": "0a6aae35cdcaca2d",
+      "source": "Copernicus Land News",
+      "kind": "eo",
+      "title": "Product update: Medium Resolution Vegetation Phenology and Productivity Version 5.0",
+      "url": "https://land.copernicus.eu/en/news/product-update-medium-resolution-vegetation-phenology-and-productivity-version-5.0",
+      "summary": "Product update: Medium Resolution Vegetation Phenology and Productivity Version 5.0",
+      "potential": "YÜKSEK — Teknik öğrenme, Türkiye uygulaması ve CV/makale çıktısına dönüşme potansiyeli var.",
+      "first_seen": "2026-12-18T17:14:58.983800+00:00"
+    },
+    {
+      "id": "2efe8a1398701e9b",
+      "source": "Copernicus Land News",
+      "kind": "eo",
+      "title": "Land Service signs new Inland Water Working Group contract",
+      "url": "https://land.copernicus.eu/en/news/land-service-signs-new-inland-water-working-group-contract",
+      "summary": "Land Service signs new Inland Water Working Group contract",
+      "potential": "ORTA — Somut veri, yöntem veya uygulama örneği içeriyorsa teknik nota ya da küçük uygulamaya dönüştürülebilir.",
+      "first_seen": "2026-12-18T17:14:58.983800+00:00"
     },
     {
       "id": "031ff9d2d3ffdb7d",
@@ -1933,18 +2063,15 @@
     }
   ],
   "lesson": {
-    "topic": "Sentinel-2: 13 bant neden önemli?",
-    "category": "Sentinel / Optik",
-    "what": "Sentinel-2, kara ve kıyı alanlarını 13 spektral bantla gözleyen optik Copernicus görevidir. Bantların mekânsal çözünürlükleri 10, 20 ve 60 metredir. Görünür, yakın kızılötesi ve red-edge bantlarının birlikte bulunması bitki, su, yangın ve arazi örtüsü analizlerinde onu çok kullanışlı yapar.",
-    "why": "NDVI, NBR veya NDCI gibi indeksler yalnızca formül değildir; hangi bantların hangi fiziksel özelliğe duyarlı olduğunu anlamak gerekir. Level-2A yüzey yansıtımı atmosfer etkileri düzeltilmiş analizler için çoğu kara uygulamasında daha uygun başlangıç ürünüdür.",
-    "access": "CDSE Browser, STAC/OData ve Sentinel Hub servislerinden erişilebilir. GEE üzerinde de Sentinel-2 koleksiyonları bulunur; fakat EuroScope sana CDSE tarafındaki erişim ve işleme yollarını da öğretecek.",
-    "you": "Yangın sonrası NBR/NDVI ve kıyı su kalitesi çalışmalarınla doğrudan ilişkili. Aynı analizi CDSE/openEO tarafında tekrar etmek, tek bir platforma bağımlı olmayan bir EO iş akışı kurmanı sağlar.",
-    "idea": "Aynı Sentinel-2 zaman serisini GEE ve CDSE/openEO ile üret; veri seçimi, bulut maskeleme, tekrarlanabilirlik ve çıktı tutarlılığını karşılaştır.",
-    "details": "Sentinel-2 MSI sensörü 13 bant taşır. 10 m bantlar görünür ve NIR ayrıntısını; 20 m bantlar red-edge ve SWIR bilgisini; 60 m bantlar ise özellikle atmosferik düzeltmeye yardımcı olan daha kaba çözünürlüklü kanalları içerir. L1C ürün TOA yansıtımıdır; L2A ise atmosferik düzeltme sonrası BOA yüzey yansıtımını hedefler. NDVI bitki canlılığına, NBR yangın etkisine, NDWI türevleri su/nem özelliklerine duyarlıdır; fakat indeks değeri tek başına fiziksel gerçeğin tamamı değildir.",
-    "workflow": "1) L2A koleksiyonunu seç. 2) Bulut/gölge kalite bilgisini kullan. 3) AOI ve tarihi filtrele. 4) İndeksi hesapla. 5) Mevsimsellik ve arazi sınıfını dikkate al. 6) Mümkünse saha/kurumsal veriyle doğrula.",
-    "limits": "Bulut, gölge, kıyı pikselleri, sığ su tabanı ve atmosferik etkiler indeksleri yanıltabilir. Farklı tarihler karşılaştırılırken mevsim ve görüntü geometrisi göz ardı edilmemeli.",
-    "concepts": "L1C · L2A · red-edge · surface reflectance",
-    "url": "https://dataspace.copernicus.eu/explore-data/data-collections/sentinel-data/sentinel-2"
+    "topic": "Sentinel-3: kıyı ve çevre izlemede farklı ölçek",
+    "category": "Sentinel / Okyanus-Kara",
+    "what": "Sentinel-3; okyanus rengi, kara/deniz yüzey sıcaklığı ve yüzey özelliklerini izleyen çok sensörlü bir görevdir. Sentinel-2 kadar yüksek mekânsal çözünürlük hedeflemez; bunun yerine geniş alanı sık tekrarlarla gözlemek çevresel zaman serileri için avantaj sağlar.",
+    "why": "Bir sensörün “daha yüksek çözünürlüklü” olması her zaman daha iyi olduğu anlamına gelmez. Kıyı su kalitesi gibi konularda Sentinel-2 mekânsal ayrıntı sağlarken Sentinel-3 daha sık ve geniş ölçekli çevresel gözlem sağlayabilir.",
+    "access": "CDSE üzerinden Sentinel-3 koleksiyonları keşfedilebilir ve indirilebilir. Ürün seçerken sensör ve ürün tipini araştırma sorusuna göre ayırmak gerekir.",
+    "you": "İzmir Körfezi çalışmanda Sentinel-2 tabanlı göstergelerin yanına Sentinel-3 deniz rengi ürünlerini eklemek, tek sensörlü analizden çok-sensörlü bir çalışmaya geçiş sağlar.",
+    "idea": "İzmir Körfezi için Sentinel-2 ve Sentinel-3 tabanlı klorofil göstergelerinin mekânsal ve zamansal uyumunu istasyon verileriyle değerlendir.",
+    "concepts": "OLCI · SLSTR · ocean colour · temporal resolution",
+    "url": "https://dataspace.copernicus.eu/explore-data/data-collections/sentinel-data/sentinel-3"
   },
   "curriculum": [
     {
@@ -2043,8 +2170,7 @@
     }
   ],
   "errors": [
-    "AÇA Türkiye: HTTPSConnectionPool(host='aca.csb.gov.tr', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='aca.csb.gov.tr', port=443) at 0x7f11ee45c1a0>, 'Connection to aca.csb.gov.tr timed out. (connect timeout=35)'))",
-    "Copernicus Land News: HTTPSConnectionPool(host='land.copernicus.eu', port=443): Read timed out. (read timeout=35)",
+    "AÇA Türkiye: HTTPSConnectionPool(host='aca.csb.gov.tr', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='aca.csb.gov.tr', port=443) at 0x7fcda1f46840>, 'Connection to aca.csb.gov.tr timed out. (connect timeout=35)'))",
     "Eionet: 503 Server Error: Service Temporarily Unavailable for url: https://www.eionet.europa.eu/",
     "Eionet Dataflows: 503 Server Error: Service Temporarily Unavailable for url: https://www.eionet.europa.eu/reportnet/dataflows"
   ]

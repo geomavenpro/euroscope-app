@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-21T23:57:56.734239+00:00",
+  "updated_at": "2026-12-22T13:19:18.966452+00:00",
   "items": [
     {
       "id": "a59501af9cabcc31",
@@ -802,6 +802,16 @@
       "first_seen": "2026-10-22T10:58:28.537908+00:00"
     },
     {
+      "id": "bd57b5826faf229a",
+      "source": "Copernicus Data Space News",
+      "kind": "eo",
+      "title": "December 22, 2026 Copernicus Sentinel-3B unavailability notice for Lunar Calibration planned on 24 December 2026 [DOY 358] Operational ESA news Sentinel-3 Read article",
+      "url": "https://dataspace.copernicus.eu/news/2026-12-22-copernicus-sentinel-3b-unavailability-notice-lunar-calibration-planned-24-december",
+      "summary": "December 22, 2026 Copernicus Sentinel-3B unavailability notice for Lunar Calibration planned on 24 December 2026 [DOY 358] Operational ESA news Sentinel-3 Read article",
+      "potential": "YÜKSEK — Teknik öğrenme, Türkiye uygulaması ve CV/makale çıktısına dönüşme potansiyeli var.",
+      "first_seen": "2026-12-22T13:19:18.966452+00:00"
+    },
+    {
       "id": "e48bbfc5e8875368",
       "source": "Copernicus Data Space News",
       "kind": "eo",
@@ -1348,16 +1358,6 @@
       "title": "October 22, 2026 Upgrade of S-1 On-Demand Production service [2026-11-05] Data disruption System updates Sentinel-1 Read article",
       "url": "https://dataspace.copernicus.eu/news/2026-10-22-upgrade-s-1-demand-production-service-2026-11-05",
       "summary": "October 22, 2026 Upgrade of S-1 On-Demand Production service [2026-11-05] Data disruption System updates Sentinel-1 Read article",
-      "potential": "YÜKSEK — Teknik öğrenme, Türkiye uygulaması ve CV/makale çıktısına dönüşme potansiyeli var.",
-      "first_seen": "2026-10-22T10:58:28.537908+00:00"
-    },
-    {
-      "id": "382ffb591923439e",
-      "source": "Copernicus Data Space News",
-      "kind": "eo",
-      "title": "October 22, 2026 Copernicus Sentinel-1 L1 and L2 Products: New Processing Baseline Operational ESA news Sentinel-1 Read article",
-      "url": "https://dataspace.copernicus.eu/news/2026-10-22-copernicus-sentinel-1-l1-and-l2-products-new-processing-baseline",
-      "summary": "October 22, 2026 Copernicus Sentinel-1 L1 and L2 Products: New Processing Baseline Operational ESA news Sentinel-1 Read article",
       "potential": "YÜKSEK — Teknik öğrenme, Türkiye uygulaması ve CV/makale çıktısına dönüşme potansiyeli var.",
       "first_seen": "2026-10-22T10:58:28.537908+00:00"
     },
@@ -2063,15 +2063,15 @@
     }
   ],
   "lesson": {
-    "topic": "Sentinel-5P + TROPOMI: atmosferi haritalamak",
-    "category": "Atmosfer",
-    "what": "Sentinel-5P üzerindeki TROPOMI sensörü NO₂, SO₂, CO, CH₄, ozon, formaldehit ve aerosol gibi atmosfer bileşenlerini küresel ölçekte izler. Bu ürünler doğrudan yer seviyesi hava kalitesi istasyonu ölçümü değildir; atmosferik kolon bilgisini temsil eden ürünlerin fiziksel anlamı analizden önce anlaşılmalıdır.",
-    "why": "Uydu atmosfer ürünlerinde kalite bayrakları ve qa_value gibi değişkenler kritik önemdedir. Haritayı doğrudan ortalamak yerine düşük kaliteli gözlemleri elemek, bulut ve ölçüm geometrisi etkilerini dikkate almak gerekir.",
-    "access": "CDSE üzerinde Sentinel-5P koleksiyonlarına erişilebilir; bazı Level-2 koleksiyonları openEO ile sunucu tarafında işlenebilir. Böylece büyük zaman serilerini tek tek dosya indirmeden analiz etmek mümkündür.",
-    "you": "CBS + iklim/çevre profilin için yeni bir araştırma hattı açar. Arazi kullanımı, ulaşım veya sanayi katmanlarını atmosfer gözlemleriyle ilişkilendirerek EO ile politika/şehir çalışmalarını birleştirebilirsin.",
-    "idea": "Ankara’da 2019–2026 NO₂ mevsimselliğini CLMS arazi örtüsü ve ana ulaşım koridorlarıyla birlikte incele; uydu ürününün sınırlılıklarını ayrıca tartış.",
-    "concepts": "TROPOMI · L2 · qa_value · tropospheric column",
-    "url": "https://dataspace.copernicus.eu/explore-data/data-collections/sentinel-data/sentinel-5p"
+    "topic": "STAC ve OData: katalog API’si ne demek?",
+    "category": "API / Veri Keşfi",
+    "what": "STAC, mekânsal-zamansal varlıkları standart JSON yapılarıyla tanımlayan açık bir katalog yaklaşımıdır. OData ise CDSE kataloğunda ürünleri özelliklerine göre sorgulamak ve erişmek için kullanılan başka bir API yoludur. İkisi de “uydu görüntüsünü analiz eden algoritma” değildir; öncelikle doğru veriyi bulma ve erişim problemini çözer.",
+    "why": "Manuel Browser kullanımı birkaç görüntü için yeterlidir. Yüzlerce tarih, farklı AOI veya tekrarlanan araştırma akışı olduğunda programatik katalog sorgusu araştırmanın tekrarlanabilirliğini ciddi biçimde artırır.",
+    "access": "Python/Colab içinde tarih, geometri, koleksiyon ve ürün özelliklerine göre sorgu kurup sonuç URL/kimliklerini sonraki indirme veya işleme adımına aktarabilirsin.",
+    "you": "Afet öncesi/sonrası veya uzun zaman serisi analizlerinde veri toplama aşamasını otomatikleştirmen için yararlı.",
+    "idea": "Türkiye’de seçilen herhangi bir afet AOI’si için olay tarihinden önce/sonra uygun Sentinel ürünlerini otomatik bulan küçük bir “EO Data Finder” geliştir.",
+    "concepts": "catalogue · collection · item · spatial/temporal query",
+    "url": "https://documentation.dataspace.copernicus.eu/APIs.html"
   },
   "curriculum": [
     {
@@ -2170,7 +2170,7 @@
     }
   ],
   "errors": [
-    "AÇA Türkiye: HTTPSConnectionPool(host='aca.csb.gov.tr', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='aca.csb.gov.tr', port=443) at 0x7f1894053c20>, 'Connection to aca.csb.gov.tr timed out. (connect timeout=35)'))",
+    "AÇA Türkiye: HTTPSConnectionPool(host='aca.csb.gov.tr', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='aca.csb.gov.tr', port=443) at 0x7f87f98ca2d0>, 'Connection to aca.csb.gov.tr timed out. (connect timeout=35)'))",
     "Eionet: 503 Server Error: Service Temporarily Unavailable for url: https://www.eionet.europa.eu/",
     "Eionet Dataflows: 503 Server Error: Service Temporarily Unavailable for url: https://www.eionet.europa.eu/reportnet/dataflows"
   ]
